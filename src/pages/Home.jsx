@@ -3,10 +3,11 @@ import logo from "../../public/logo001.png";
 import Achieve from "../components/Achieve";
 import Header from "./Header";
 import Intro from "../components/Intro";
-import PhotoBanner from "../components/PhotoBanner";
+
 import Work from "../components/Work";
 import Cta from "../components/Cta";
 import Team from "../components/Team";
+import { Link } from "react-router-dom";
 
 
 
@@ -41,9 +42,10 @@ const Home = () => {
               <button className="px-7 py-2 border-2 border-[#222] rounded-full font-medium text-xl hover:bg-[#eef1fd] transition">
                 SERVICES
               </button>
-              <button className="px-7 py-2 border-2 border-[#222] rounded-full font-medium text-xl hover:bg-[#eef1fd] transition">
-                CONTACT
+              <button className="px-7 py-2 border-2 border-[#222] rounded-full font-medium text-xl hover:bg-[#eef1fd] transition hover:scale-105">
+                <Link to="/contact" className="cursor-pointer hover:text-blue-500 transition">CONTACT</Link>
               </button>
+
             </div>
           </section>
 

@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 const Intro = () => {
   return (
@@ -59,8 +60,8 @@ const Intro = () => {
               </div>
             </div>
             <div className="ml-[150px]">
-              <button className="px-7 py-2 border-2 border-[#222] rounded-full font-medium text-xl hover:bg-[#eef1fd] transition">
-                CONTACT
+              <button className="px-7 py-2 border-2 border-[#222] rounded-full font-medium text-xl hover:bg-[#eef1fd] transition hover:scale-105">
+               <Link to="/contact" className="cursor-pointer hover:text-blue-500 transition ">CONTACT</Link>
               </button>
             </div>
           </div>

@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 const Cta = () => {
   return (
@@ -23,8 +24,8 @@ const Cta = () => {
     <button className="px-7 py-2 border-2 border-[#fff] rounded-full font-medium text-xl hover:bg-[#eef1fd] hover:text-black transition">
       SERVICES
     </button>
-    <button className="px-7 py-2 border-2 border-[#fff] rounded-full font-medium text-xl hover:bg-[#eef1fd] hover:text-black transition">
-      CONTACT
+    <button className="px-7 py-2 border-2 border-[#fff] rounded-full font-medium text-xl hover:bg-[#eef1fd] hover:text-black transition hover:scale-105">
+      <Link to="/contact" className="cursor-pointer hover:text-blue-500 transition ">CONTACT</Link>
     </button>
   </div>
 </section>

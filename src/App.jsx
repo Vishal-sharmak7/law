@@ -5,6 +5,8 @@ import Contact from "./pages/Contact";
 import Header from "./pages/Header";
 import About from "./pages/About";
 import Team from "./components/Team";
+import Footer from "./components/Footer";
+import ServicesPage from "./pages/Services";
 
 const App = () => {
   return (
@@ -16,8 +18,9 @@ const App = () => {
         <Route path="/team" element={<Team />} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="/services" element={<ServicesPage />} />
       </Routes>
-      
+      <Footer/>
     </BrowserRouter>
   );
 };

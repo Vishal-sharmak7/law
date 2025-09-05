@@ -19,7 +19,7 @@ const Header = () => {
               
               className="flex items-center justify-between w-full cursor-pointer hover:text-blue-500 transition"
             >
-              SERVICE
+              <Link to="/services" className="cursor-pointer hover:text-blue-500 transition">SERVICES</Link>
               <svg
                 className={`w-3 h-3 ms-2 transition-transform ${
                   isOpen ? "rotate-180" : "rotate-0"

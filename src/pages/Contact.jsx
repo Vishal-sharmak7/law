@@ -3,7 +3,7 @@ import React from "react";
 const Contact = () => {
   return (
     <>
-      <section className="text-center p-10 mt-20">
+      <section className="text-center p-10 mt-20 bg-gray-50">
         <p>CONTACT US</p>
         <h2 className="text-[4rem] font-bold tracking-wider">Contact Us</h2>
         <p className="services-description max-w-2xl mx-auto my-5 text-base text-[#333]">
@@ -68,7 +68,7 @@ const Contact = () => {
               placeholder="Phone Number"
               required
             />
-            <p className="font-light italic">Your phone number must be registered on WhatsApp for easy communication.</p>
+            <p className="font-light text-[15px] italic">Your phone number must be registered on WhatsApp for easy communication.</p>
           </div>
 
           {/* Platform */}
